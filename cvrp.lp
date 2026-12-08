@@ -45,7 +45,7 @@ Subject To
  rounded_cap[5]: arcs[1,0] + arcs[1,3] + arcs[1,4] + arcs[1,5] + arcs[2,0]
    + arcs[2,3] + arcs[2,4] + arcs[2,5] >= 1
  rounded_cap[6]: arcs[1,0] + arcs[1,2] + arcs[1,4] + arcs[1,5] + arcs[3,0]
-   + arcs[3,2] + arcs[3,4] + arcs[3,5] >= 1
+   + arcs[3,2] + arcs[3,4] + arcs[3,5] >= 2
  rounded_cap[7]: arcs[1,0] + arcs[1,2] + arcs[1,3] + arcs[1,5] + arcs[4,0]
    + arcs[4,2] + arcs[4,3] + arcs[4,5] >= 1
  rounded_cap[8]: arcs[1,0] + arcs[1,2] + arcs[1,3] + arcs[1,4] + arcs[5,0]
@@ -63,17 +63,17 @@ Subject To
  rounded_cap[14]: arcs[4,0] + arcs[4,1] + arcs[4,2] + arcs[4,3] + arcs[5,0]
    + arcs[5,1] + arcs[5,2] + arcs[5,3] >= 1
  rounded_cap[15]: arcs[1,0] + arcs[1,4] + arcs[1,5] + arcs[2,0] + arcs[2,4]
-   + arcs[2,5] + arcs[3,0] + arcs[3,4] + arcs[3,5] >= 1
+   + arcs[2,5] + arcs[3,0] + arcs[3,4] + arcs[3,5] >= 2
  rounded_cap[16]: arcs[1,0] + arcs[1,3] + arcs[1,5] + arcs[2,0] + arcs[2,3]
-   + arcs[2,5] + arcs[4,0] + arcs[4,3] + arcs[4,5] >= 1
+   + arcs[2,5] + arcs[4,0] + arcs[4,3] + arcs[4,5] >= 2
  rounded_cap[17]: arcs[1,0] + arcs[1,3] + arcs[1,4] + arcs[2,0] + arcs[2,3]
-   + arcs[2,4] + arcs[5,0] + arcs[5,3] + arcs[5,4] >= 1
+   + arcs[2,4] + arcs[5,0] + arcs[5,3] + arcs[5,4] >= 2
  rounded_cap[18]: arcs[1,0] + arcs[1,2] + arcs[1,5] + arcs[3,0] + arcs[3,2]
-   + arcs[3,5] + arcs[4,0] + arcs[4,2] + arcs[4,5] >= 1
+   + arcs[3,5] + arcs[4,0] + arcs[4,2] + arcs[4,5] >= 2
  rounded_cap[19]: arcs[1,0] + arcs[1,2] + arcs[1,4] + arcs[3,0] + arcs[3,2]
-   + arcs[3,4] + arcs[5,0] + arcs[5,2] + arcs[5,4] >= 1
+   + arcs[3,4] + arcs[5,0] + arcs[5,2] + arcs[5,4] >= 2
  rounded_cap[20]: arcs[1,0] + arcs[1,2] + arcs[1,3] + arcs[4,0] + arcs[4,2]
-   + arcs[4,3] + arcs[5,0] + arcs[5,2] + arcs[5,3] >= 1
+   + arcs[4,3] + arcs[5,0] + arcs[5,2] + arcs[5,3] >= 2
  rounded_cap[21]: arcs[2,0] + arcs[2,1] + arcs[2,5] + arcs[3,0] + arcs[3,1]
    + arcs[3,5] + arcs[4,0] + arcs[4,1] + arcs[4,5] >= 1
  rounded_cap[22]: arcs[2,0] + arcs[2,1] + arcs[2,4] + arcs[3,0] + arcs[3,1]
@@ -83,17 +83,17 @@ Subject To
  rounded_cap[24]: arcs[3,0] + arcs[3,1] + arcs[3,2] + arcs[4,0] + arcs[4,1]
    + arcs[4,2] + arcs[5,0] + arcs[5,1] + arcs[5,2] >= 1
  rounded_cap[25]: arcs[1,0] + arcs[1,5] + arcs[2,0] + arcs[2,5] + arcs[3,0]
-   + arcs[3,5] + arcs[4,0] + arcs[4,5] >= 1
+   + arcs[3,5] + arcs[4,0] + arcs[4,5] >= 2
  rounded_cap[26]: arcs[1,0] + arcs[1,4] + arcs[2,0] + arcs[2,4] + arcs[3,0]
-   + arcs[3,4] + arcs[5,0] + arcs[5,4] >= 1
+   + arcs[3,4] + arcs[5,0] + arcs[5,4] >= 2
  rounded_cap[27]: arcs[1,0] + arcs[1,3] + arcs[2,0] + arcs[2,3] + arcs[4,0]
-   + arcs[4,3] + arcs[5,0] + arcs[5,3] >= 1
+   + arcs[4,3] + arcs[5,0] + arcs[5,3] >= 2
  rounded_cap[28]: arcs[1,0] + arcs[1,2] + arcs[3,0] + arcs[3,2] + arcs[4,0]
-   + arcs[4,2] + arcs[5,0] + arcs[5,2] >= 1
+   + arcs[4,2] + arcs[5,0] + arcs[5,2] >= 2
  rounded_cap[29]: arcs[2,0] + arcs[2,1] + arcs[3,0] + arcs[3,1] + arcs[4,0]
-   + arcs[4,1] + arcs[5,0] + arcs[5,1] >= 1
+   + arcs[4,1] + arcs[5,0] + arcs[5,1] >= 2
  rounded_cap[30]: arcs[1,0] + arcs[2,0] + arcs[3,0] + arcs[4,0] + arcs[5,0]
-   >= 1
+   >= 2
 Bounds
 \ Note: variable lower bounds are 0 unless specified otherwise
 Binaries

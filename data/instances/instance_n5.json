@@ -3,8 +3,8 @@
   "num_customers": 5,
   "seed": 105,
   "vehicle_capacities": {
-    "weight": 100.0,
-    "volume": 100.0
+    "weight": 50.0,
+    "volume": 50.0
   },
   "fleet_size_upper_bound": 4,
   "total_demand": {
