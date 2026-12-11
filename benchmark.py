@@ -350,6 +350,14 @@ def solve_flow_tightened(instance, time_limit=60.0):
 # 4. RUN BENCHMARK SUITE
 # ---------------------------------------------------------
 if __name__ == "__main__":
+    instances = []
+    for fname in ["instance_n5.json", "instance_n10.json", "instance_n15.json", "instance_n20.json"]:
+        with open(f"data/instances/{fname}", encoding="utf-8") as f:
+            inst = json.load(f)
+        inst["nodes"] = {int(k): v for k, v in inst["nodes"].items()}
+        inst["distances"] = {int(k1): {int(k2): d for k2, d in row.items()} for k1, row in inst["distances"].items()}
+        instances.append(inst)
+
     # Load baseline instance first to verify exact match (expected obj = 237.26)
     with open("data/instances/instance_n5.json", encoding="utf-8") as f:
         base_inst = json.load(f)
