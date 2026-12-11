@@ -112,7 +112,7 @@ def extract_and_validate_routes(instance, active_arcs):
 # ---------------------------------------------------------
 def solve_baseline_static(instance, time_limit=60.0):
     n = instance["num_customers"]
-    if n > 14:
+    if n > 10:
         return {
             "status": "SKIPPED_MEM",
             "obj": None,
